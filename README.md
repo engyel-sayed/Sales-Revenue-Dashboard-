@@ -1,7 +1,5 @@
 # 💰 Sales Revenue Dashboard
 
----
-
 ## 📌 Project Overview
 An interactive Excel Business Intelligence solution created to monitor enterprise revenue performance, order volume, and dynamic market trends using Excel Pivot Tables and Slicers.
 
